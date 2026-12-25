@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 const coffees = [
   {
     name: 'House espresso',
@@ -44,6 +46,9 @@ export default function Home() {
           </a>
         </nav>
         <div className="header-actions">
+          <Link className="language-switch" href="/tr" hrefLang="tr" lang="tr">
+            TR
+          </Link>
           <a className="pill-btn is-primary" href="#menu">
             Find your cup
           </a>

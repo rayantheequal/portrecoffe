@@ -154,6 +154,18 @@ input {
   font-weight: 600;
 }
 
+.language-switch {
+  min-height: 44px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
 .hero-stage {
   position: relative;
   min-height: calc(100dvh - var(--hud-height));
