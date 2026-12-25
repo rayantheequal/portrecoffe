@@ -442,6 +442,411 @@ input {
   touch-action: none;
 }
 
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 17px;
+  letter-spacing: 0;
+}
+
+.hero-glow {
+  position: absolute;
+  width: min(80vw, 760px);
+  aspect-ratio: 1;
+  left: 50%;
+  top: 45%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 168, 79, 0.12), transparent 68%);
+}
+
+.hero-cup {
+  position: absolute;
+  width: clamp(190px, 32vw, 390px);
+  aspect-ratio: 1;
+  left: 50%;
+  top: 48%;
+  transform: translate(-50%, -50%);
+  opacity: 0.52;
+  filter: drop-shadow(0 35px 45px rgba(0, 0, 0, 0.42));
+}
+
+.cup-bowl {
+  position: absolute;
+  width: 56%;
+  height: 40%;
+  left: 21%;
+  top: 35%;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.64);
+  border-top: 0;
+  border-radius: 8% 8% 48% 48% / 8% 8% 62% 62%;
+  background: linear-gradient(110deg, #f3e5c9, #b7a487 55%, #f6ead3);
+  box-shadow: inset -16px -9px 20px rgba(65, 43, 19, 0.28),
+    inset 8px 0 15px rgba(255, 255, 255, 0.4);
+}
+
+.cup-coffee {
+  position: absolute;
+  height: 10%;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(90deg, #3b2116, #765039 55%, #3c2115);
+}
+
+.cup-handle {
+  position: absolute;
+  width: 25%;
+  height: 24%;
+  left: 69%;
+  top: 41%;
+  border: 11px solid #c8b79b;
+  border-left-width: 7px;
+  border-radius: 0 50% 50% 0;
+  transform: rotate(-4deg);
+}
+
+.cup-saucer {
+  position: absolute;
+  width: 72%;
+  height: 7%;
+  left: 14%;
+  top: 76%;
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  border-radius: 50%;
+  background: linear-gradient(#d8c7aa, #9f8967);
+}
+
+.cup-steam {
+  position: absolute;
+  width: 9%;
+  height: 21%;
+  top: 9%;
+  border-left: 2px solid rgba(212, 168, 79, 0.58);
+  border-radius: 50%;
+  transform: rotate(12deg);
+}
+
+.cup-steam-one {
+  left: 38%;
+}
+
+.cup-steam-two {
+  left: 50%;
+  top: 4%;
+  height: 25%;
+  transform: rotate(-9deg);
+}
+
+.cup-steam-three {
+  left: 62%;
+  top: 11%;
+  height: 18%;
+  transform: rotate(15deg);
+}
+
+.hero-content {
+  max-width: 820px;
+}
+
+.hero-title,
+.hero-subtitle,
+.hero-cta-row,
+.eyebrow,
+.hero-note,
+.scroll-cue {
+  text-shadow: 0 2px 24px rgba(9, 9, 11, 0.8);
+}
+
+.eyebrow,
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  padding: 9px 13px;
+  border: 1px solid var(--gold-soft);
+  border-radius: 999px;
+  background: rgba(9, 9, 11, 0.48);
+}
+
+.eyebrow-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 12px var(--gold);
+}
+
+.hero-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.hero-note-line {
+  width: 28px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transform: translateX(-50%);
+}
+
+.scroll-cue span {
+  color: var(--gold);
+  font-size: 16px;
+}
+
+.section-shell {
+  padding-top: 104px;
+  padding-bottom: 104px;
+}
+
+.section-kicker {
+  margin-bottom: 22px;
+}
+
+.section-heading {
+  max-width: 760px;
+}
+
+.craft-card {
+  position: relative;
+  min-height: 230px;
+  padding-top: 70px;
+  overflow: hidden;
+  transition: transform 220ms var(--ease-apple), border-color 220ms var(--ease-apple);
+}
+
+.craft-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+
+.craft-number {
+  position: absolute;
+  top: 24px;
+  right: 26px;
+  color: rgba(245, 243, 239, 0.28);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+.craft-icon {
+  position: absolute;
+  top: 22px;
+  left: 26px;
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 29px;
+  line-height: 1;
+}
+
+.menu-section {
+  max-width: none;
+  padding-right: max(24px, calc((100vw - 1240px) / 2));
+  padding-left: max(24px, calc((100vw - 1240px) / 2));
+  background:
+    radial-gradient(ellipse at 80% 10%, rgba(212, 168, 79, 0.06), transparent 38%),
+    var(--bg);
+}
+
+.menu-card {
+  overflow: hidden;
+}
+
+.drink-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--hairline);
+  background: radial-gradient(circle at 50% 44%, #35281e, #191512 62%, #121216);
+}
+
+.drink-art-latte {
+  background: radial-gradient(circle at 50% 44%, #66513d, #292018 62%, #121216);
+}
+
+.drink-art-pour-over {
+  background: radial-gradient(circle at 50% 44%, #4a4935, #25251b 62%, #121216);
+}
+
+.drink-orbit {
+  position: absolute;
+  width: 65%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(212, 168, 79, 0.2);
+  border-radius: 50%;
+}
+
+.drink-cup {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 29%;
+  height: 31%;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-top: 0;
+  border-radius: 5% 5% 42% 42%;
+  background: linear-gradient(110deg, #e6d4b5, #a78f6d 75%, #d7c2a0);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.34);
+}
+
+.drink-cup::after {
+  position: absolute;
+  top: 14%;
+  right: -24%;
+  width: 28%;
+  height: 42%;
+  border: 5px solid #bdab8b;
+  border-left: 0;
+  border-radius: 0 50% 50% 0;
+  content: "";
+}
+
+.drink-liquid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 11%;
+  background: #4c2c1b;
+}
+
+.drink-art-latte .drink-liquid {
+  background: radial-gradient(ellipse, #c8a878 0 30%, #794d31 32% 60%, #4c2c1b 62%);
+}
+
+.drink-art-pour-over .drink-cup {
+  width: 31%;
+  height: 25%;
+  border-radius: 5% 5% 32% 32%;
+}
+
+.drink-art-pour-over .drink-cup::before {
+  position: absolute;
+  left: 4%;
+  bottom: 96%;
+  width: 92%;
+  height: 48%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: linear-gradient(110deg, #d9c8a8, #9e8969);
+  clip-path: polygon(15% 0, 85% 0, 100% 100%, 0 100%);
+  content: "";
+}
+
+.drink-shadow {
+  position: absolute;
+  top: 67%;
+  width: 46%;
+  height: 7%;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.46);
+  filter: blur(7px);
+}
+
+.menu-card-body {
+  min-height: 190px;
+}
+
+.visit-card {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 88% 50%, rgba(212, 168, 79, 0.1), transparent 34%),
+    var(--surface);
+}
+
+.visit-lead {
+  margin-bottom: 0;
+}
+
+.visit-aside {
+  display: flex;
+  min-height: 230px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  border: 1px solid var(--gold-soft);
+  border-radius: 14px;
+  background: rgba(9, 9, 11, 0.45);
+  text-align: center;
+}
+
+.visit-aside-mark {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 64px;
+  line-height: 1;
+}
+
+.visit-aside p {
+  max-width: 250px;
+  color: var(--fg);
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.visit-aside-caption {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+}
+
+.site-footer {
+  display: flex;
+  min-height: 88px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px max(24px, calc((100vw - 1240px) / 2));
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.site-footer .brand-link {
+  color: var(--fg);
+}
+
+.footer-top {
+  color: var(--gold);
+}
+
 @media (max-width: 960px) {
   .craft-grid,
   .menu-grid,
@@ -455,6 +860,35 @@ input {
   .nav-pills {
     display: none;
   }
+
+  .hero-stage {
+    min-height: calc(100svh - var(--hud-height));
+    padding: 56px 20px 100px;
+  }
+
+  .hero-cup {
+    top: 38%;
+    opacity: 0.34;
+  }
+
+  .hero-content {
+    gap: 17px;
+  }
+
+  .hero-title {
+    font-size: clamp(44px, 13vw, 68px);
+  }
+
+  .section-shell {
+    padding-top: 76px;
+    padding-bottom: 76px;
+  }
+
+  .site-footer {
+    flex-wrap: wrap;
+    padding-top: 22px;
+    padding-bottom: 22px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -462,6 +896,7 @@ input {
     scroll-behavior: auto;
   }
   .menu-card,
+  .craft-card,
   .pill-btn,
   .icon-btn,
   .nav-pill {
